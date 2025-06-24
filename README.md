@@ -1,6 +1,6 @@
 # Beyond Entropy: Region Confidence Proxy for Wild Test-Time Adaptation
 
-This is the official project repository for [Beyond Entropy: Region Confidence Proxy for Wild Test-Time Adaptation 🔗](https://arxiv.org/abs/2505.20704) by
+This is the official project repository for [Beyond Entropy: Region Confidence Proxy for Wild Test-Time Adaptation](https://arxiv.org/abs/2505.20704) and [中文博客 🔗](https://leodreamer2004.github.io/p/paper-reading/region-confidence-proxy-for-wild-test-time-adaption/) by
 Zixuan Hu, Yichun Hu, Xiaotong Li, Shixiang Tang and Ling-Yu Duan **(ICML 2025)**.
 
 ## Introduction
